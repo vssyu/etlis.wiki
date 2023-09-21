@@ -1,5 +1,5 @@
 # etlis
-elingsh larning
+
 Some people believe that school children should not be given homework by their teachers, whereas others argue that homework plays an important role in the education of children. Discuss both of these views and give your own opinion.
 
 People’s opinions differ as to whether or not school children should be given homework. While there are some strong arguments against the setting of homework, I still believe that it is a necessary aspect of education.
